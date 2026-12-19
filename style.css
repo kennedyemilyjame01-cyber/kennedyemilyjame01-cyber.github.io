@@ -103,6 +103,14 @@ h2 { margin-bottom: 0; font: 500 clamp(2.4rem, 5vw, 3.6rem)/1 var(--serif); lett
   transition: transform .45s cubic-bezier(.2,.7,.2,1);
 }
 
+.video-player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.38;
+  background: #dfd6c9;
+  object-fit: cover;
+}
+
 .image-button:hover img, .image-button:focus-visible img { transform: scale(1.035); }
 .image-button:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .zoom-label { position: absolute; right: 14px; bottom: 14px; padding: 9px 12px; background: var(--paper); font-size: .68rem; opacity: 0; transform: translateY(4px); transition: .2s ease; }
@@ -155,6 +163,7 @@ h2 { margin-bottom: 0; font: 500 clamp(2.4rem, 5vw, 3.6rem)/1 var(--serif); lett
   .section-heading { align-items: start; flex-direction: column; gap: 17px; margin-bottom: 29px; }
   .gallery { grid-template-columns: 1fr; gap: 39px; }
   .image-button img { aspect-ratio: 1.18; }
+  .video-player { aspect-ratio: 1.18; }
   .zoom-label { opacity: 1; transform: none; }
   .site-footer { min-height: 140px; flex-wrap: wrap; gap: 13px 20px; padding: 28px 0; }
   .site-footer p { width: 100%; }
